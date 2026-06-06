@@ -12,9 +12,6 @@ A multi-step survey app to gauge student demand for a campus delivery and errand
 ## Tech Stack
 `HTML` `CSS` `JavaScript` `Google Apps Script`
 
-## Admin Access
-Default password: `campusrun2026`
-
 ## Author
 **Faridat Adesanya ~ Dlone**  
 [GitHub](https://github.com/DloneW) · [Portfolio](#)
